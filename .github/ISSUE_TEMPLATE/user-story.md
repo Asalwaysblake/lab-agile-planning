@@ -1,22 +1,23 @@
 ---
 name: User Story
-about: Creating story with Gherkin
+about: This template is for creating user stories
 title: ''
 labels: ''
 assignees: ''
 
 ---
 
-As a [ROLE]
-
-I need [FUNCTION]
-
-So that [BENEFIT]
-
-[document when you know]
-
-Given [some context]
-
-When [certain action is taken]
-
-Then [the outcome of action is observed]
+**As a** [role]  
+ **I need** [function]  
+ **So that** [benefit]  
+   
+ ### Details and Assumptions
+ * [document what you know]
+   
+ ### Acceptance Criteria  
+   
+ ```gherkin
+ Given [some context]
+ When [certain action is taken]
+ Then [the outcome of action is observed]
+ ```
